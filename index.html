@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Maha Collection — a luxury-style demo boutique for dresses, borkha, hijab, accessories and skincare.">
+<meta name="theme-color" content="#f8f3ed">
+<title>Maha Collection | Women's Fashion & Beauty Demo</title>
+<style>
+:root{--ink:#29231f;--muted:#7d7168;--gold:#b28a55;--cream:#faf7f2;--line:#e9e0d5}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font-family:Georgia,'Times New Roman',serif}
+.demo{background:#29231f;color:#fff;text-align:center;padding:9px 12px;font:11px Arial;letter-spacing:1.4px}
+header{padding:22px 5vw 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{text-align:center;flex:1}.brand h1{font-size:clamp(23px,4vw,34px);letter-spacing:4px;margin:0;font-weight:500}.brand small{font:10px Arial;letter-spacing:3px;color:var(--gold)}
+nav{display:flex;gap:20px;justify-content:center;padding:15px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}nav a{font:11px Arial;letter-spacing:1.5px;text-transform:uppercase}
+.actions{font:13px Arial;white-space:nowrap}.hero{margin:25px 4vw;background:linear-gradient(100deg,rgba(30,24,20,.68),rgba(30,24,20,.05)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:430px;display:flex;align-items:center;color:#fff;padding:8vw;border-radius:3px}
+.hero div{max-width:470px}.eyebrow{font:11px Arial;letter-spacing:3px;color:#e8c99e}.hero h2{font-size:clamp(38px,6vw,66px);font-weight:400;line-height:1.02;margin:18px 0}.hero p{font:14px/1.8 Arial;color:#f4ece3}.btn{display:inline-block;background:var(--gold);color:white;padding:14px 23px;border:0;font:11px Arial;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;margin-top:12px}
+.section{padding:45px 5vw}.section-head{text-align:center;margin-bottom:28px}.section-head small{font:10px Arial;letter-spacing:2px;color:var(--gold)}.section-head h2{font-size:34px;font-weight:400;margin:10px 0}
+.searchrow{display:flex;gap:10px;max-width:560px;margin:0 auto 24px}.searchrow input{flex:1;min-width:0;padding:13px;border:1px solid var(--line);font:14px Arial}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:28px}.filter{background:white;border:1px solid var(--line);padding:9px 15px;font:11px Arial;cursor:pointer}.filter.active{background:var(--ink);color:#fff}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{min-width:0}.product img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--cream)}.product h3{font-size:17px;font-weight:400;margin:12px 0 5px}.product p{font:12px Arial;color:var(--muted);margin:0}.price{font:14px Arial;margin-top:9px}.add{border:1px solid var(--gold);background:white;color:#7d5b32;padding:10px 13px;width:100%;margin-top:12px;cursor:pointer;font:10px Arial;letter-spacing:1px}
+.note{text-align:center;background:var(--cream);padding:38px 6vw;margin:10px 4vw}.note h2{font-weight:400;font-size:30px}.note p{font:13px/1.8 Arial;color:var(--muted);max-width:600px;margin:auto}
+footer{background:#29231f;color:#f7f0e8;padding:35px 6vw;text-align:center}footer h2{font-weight:400;letter-spacing:3px}footer p{font:12px/1.8 Arial;color:#cfc3b6}
+#cart{position:fixed;right:18px;bottom:18px;background:#29231f;color:white;border:0;padding:14px 18px;border-radius:30px;font:12px Arial;box-shadow:0 4px 18px #0003;cursor:pointer}
+#toast{position:fixed;bottom:78px;right:18px;background:#fff;border:1px solid var(--line);padding:12px 16px;font:12px Arial;display:none;box-shadow:0 4px 20px #0002}
+@media(max-width:800px){.products{grid-template-columns:repeat(2,1fr)}header{padding:18px 4vw}.actions{font-size:11px}.hero{min-height:380px;margin:16px 3vw}.section{padding:35px 4vw}}
+@media(max-width:430px){.brand h1{letter-spacing:2px}.actions .hide{display:none}nav{gap:13px}nav a{font-size:10px}.hero{min-height:350px}.products{gap:14px}}
+</style>
+</head>
+<body>
+<div class="demo">DEMO STORE • SAMPLE PRODUCTS & PRICES • NO REAL ORDERS</div>
+<header><div class="actions">♡ <span class="hide">Wishlist</span></div><div class="brand"><h1>MAHA COLLECTION</h1><small>FASHION • MODESTY • BEAUTY</small></div><div class="actions">Bag (<span id="count">0</span>)</div></header>
+<nav><a href="#home">Home</a><a href="#shop">Shop All</a><a href="#shop" data-nav="Dresses">Dresses</a><a href="#shop" data-nav="Borkha">Borkha</a><a href="#shop" data-nav="Hijab">Hijab</a><a href="#shop" data-nav="Accessories">Accessories</a><a href="#shop" data-nav="Skin Care">Skin Care</a><a href="#about">Our Story</a></nav>
+<section class="hero" id="home"><div><span class="eyebrow">THE MAHA EDIT</span><h2>Style that feels like you.</h2><p>Discover elegant dresses, modest wear, beautiful hijabs, thoughtful accessories and skincare favourites.</p><a class="btn" href="#shop">Explore Collection</a></div></section>
+<section class="section" id="shop"><div class="section-head"><small>CURATED FOR YOUR EVERYDAY ELEGANCE</small><h2>Shop the Collection</h2></div>
+<div class="searchrow"><input id="search" placeholder="Search dresses, hijab, skincare..." aria-label="Search products"></div>
+<div class="filters"><button class="filter active" data-cat="All">All</button><button class="filter" data-cat="Dresses">Dresses</button><button class="filter" data-cat="Borkha">Borkha</button><button class="filter" data-cat="Hijab">Hijab</button><button class="filter" data-cat="Accessories">Accessories</button><button class="filter" data-cat="Skin Care">Skin Care</button></div>
+<div class="products" id="products"></div>
+</section>
+<section class="note" id="about"><h2>Beauty in every detail</h2><p>Maha Collection is a concept boutique for fashion, modesty and beauty. This website is a demonstration: products, prices and bag activity are sample content only. Skincare listings are illustrative and are not product or medical claims.</p></section>
+<footer id="contact"><h2>MAHA COLLECTION</h2><p>Fashion • Modesty • Beauty</p><p>Demo contact: hello@example.com<br>Replace this sample contact before publishing a real store.</p><p>© 2026 Maha Collection — Demo Website</p></footer>
+<button id="cart" onclick="showCart()">Demo Bag • <span id="cartcount">0</span></button><div id="toast"></div>
+<script>
+const items=[
+{name:"Floral Everyday Dress",cat:"Dresses",price:1850,img:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80"},
+{name:"Elegant Occasion Dress",cat:"Dresses",price:2450,img:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=80"},
+{name:"Classic Black Borkha",cat:"Borkha",price:2850,img:"https://images.unsplash.com/photo-1585487000160-6ebcf1237b6a?auto=format&fit=crop&w=700&q=80"},
+{name:"Soft Neutral Abaya",cat:"Borkha",price:3200,img:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"},
+{name:"Premium Chiffon Hijab",cat:"Hijab",price:550,img:"https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=700&q=80"},
+{name:"Everyday Modal Hijab",cat:"Hijab",price:650,img:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=80"},
+{name:"Golden Pearl Earrings",cat:"Accessories",price:850,img:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"},
+{name:"Classic Charm Necklace",cat:"Accessories",price:1250,img:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"},
+{name:"Hydrating Face Serum",cat:"Skin Care",price:950,img:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"},
+{name:"Daily Moisturizer",cat:"Skin Care",price:780,img:"https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80"}
+];
+let category="All",cart=[];
+const money=n=>"৳"+n.toLocaleString("en-BD");
+function render(){let q=document.getElementById("search").value.toLowerCase();let list=items.filter(x=>(category==="All"||x.cat===category)&&(x.name.toLowerCase().includes(q)||x.cat.toLowerCase().includes(q)));document.getElementById("products").innerHTML=list.map(x=>`<article class="product"><img loading="lazy" src="${x.img}" alt="${x.name}"><h3>${x.name}</h3><p>${x.cat} • Demo item</p><div class="price">${money(x.price)}</div><button class="add" onclick="add('${x.name}')">ADD TO DEMO BAG</button></article>`).join("")||"<p>No matching sample products.</p>";}
+function add(name){cart.push(name);document.getElementById("count").textContent=cart.length;document.getElementById("cartcount").textContent=cart.length;toast(name+" added to demo bag.");}
+function showCart(){toast(cart.length?("Demo bag: "+cart.join(", ")):"Your demo bag is empty.");}
+function toast(s){let t=document.getElementById("toast");t.textContent=s;t.style.display="block";clearTimeout(window.tt);window.tt=setTimeout(()=>t.style.display="none",2800);}
+document.getElementById("search").addEventListener("input",render);
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{category=b.dataset.cat;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));render();}));
+document.querySelectorAll("[data-nav]").forEach(a=>a.addEventListener("click",()=>{category=a.dataset.nav;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.dataset.cat===category));render();}));
+render();
+</script>
+</body></html>
